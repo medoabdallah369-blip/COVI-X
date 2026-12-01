@@ -1,0 +1,128 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101010">
+<title>COVIX | Official Store</title>
+<meta name="description" content="COVIX - Mobile Accessories">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0d0d0f;color:#f5f5f5;font-family:Arial,Tahoma,sans-serif}
+a{text-decoration:none;color:inherit}
+header{background:#111;border-bottom:1px solid #333;padding:17px 5%;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:5}
+.logo{font-size:30px;font-weight:900;letter-spacing:3px;direction:ltr}
+.logo span{color:#aaa}
+button{cursor:pointer;font:inherit}
+.lang{background:none;color:white;border:1px solid #777;padding:8px 14px;border-radius:6px}
+.hero{text-align:center;padding:90px 20px 85px;background:radial-gradient(ellipse at center,#333 0%,#151515 45%,#0d0d0f 80%)}
+.hero h1{font-size:clamp(38px,8vw,65px);margin:10px 0}
+.hero p{color:#bbb;font-size:17px}
+.silver{color:#c5c7ca}
+.main-btn{display:inline-block;background:#c5c7ca;color:#111;padding:13px 25px;border-radius:5px;font-weight:bold;margin-top:20px}
+section{padding:55px 6%}
+h2{font-size:28px}
+.subtitle{color:#999}
+.categories{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.cat{background:#19191c;border:1px solid #343438;padding:25px 12px;text-align:center;border-radius:9px}
+.cat b{display:block;margin-bottom:8px}
+.cat span{font-size:13px;color:#999}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.product{background:#19191c;border:1px solid #333;border-radius:10px;padding:22px;text-align:center}
+.product-icon{font-size:40px;color:#aaa}
+.product p{color:#999}
+.soon{color:#c5c7ca;border:1px solid #666;padding:6px 12px;display:inline-block;border-radius:20px;font-size:12px}
+.about{background:#171719;border-block:1px solid #333;text-align:center}
+.social{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:20px}
+.social a{border:1px solid #777;padding:10px 17px;border-radius:6px}
+footer{text-align:center;padding:25px;color:#888;font-size:13px}
+@media(max-width:650px){
+.categories{grid-template-columns:repeat(2,1fr)}
+.products{grid-template-columns:1fr}
+.hero{padding:65px 15px}
+}
+</style>
+</head>
+<body>
+
+<header>
+ <a class="logo" href="#">COVI<span>X</span></a>
+ <button class="lang" id="language">EN</button>
+</header>
+
+<div class="hero">
+ <div class="silver">COVIX OFFICIAL STORE</div>
+ <h1 data-ar="اختار أسلوبك مع COVIX"
+     data-en="Choose Your Style with COVIX">
+     اختار أسلوبك مع COVIX
+ </h1>
+ <p data-ar="إكسسوارات موبايل تجمع بين الأناقة والجودة."
+    data-en="Mobile accessories combining style and quality.">
+    إكسسوارات موبايل تجمع بين الأناقة والجودة.
+ </p>
+ <a class="main-btn" href="#categories"
+    data-ar="اكتشف منتجاتنا"
+    data-en="Explore Products">اكتشف منتجاتنا</a>
+</div>
+
+<section id="categories">
+ <h2 data-ar="أقسام المتجر" data-en="Shop Categories">أقسام المتجر</h2>
+ <p class="subtitle" data-ar="كل احتياجات موبايلك في مكان واحد."
+    data-en="Everything your phone needs in one place.">
+    كل احتياجات موبايلك في مكان واحد.
+ </p>
+ <div class="categories">
+  <div class="cat"><b data-ar="جرابات الموبايل" data-en="Phone Cases">جرابات الموبايل</b><span data-ar="حماية وأناقة" data-en="Protection & Style">حماية وأناقة</span></div>
+  <div class="cat"><b data-ar="الشواحن" data-en="Chargers">الشواحن</b><span data-ar="طاقة وأداء" data-en="Power & Performance">طاقة وأداء</span></div>
+  <div class="cat"><b data-ar="الكابلات والوصلات" data-en="Cables">الكابلات والوصلات</b><span data-ar="اتصال أسرع" data-en="Fast Connection">اتصال أسرع</span></div>
+  <div class="cat"><b data-ar="إكسسوارات متنوعة" data-en="Accessories">إكسسوارات متنوعة</b><span data-ar="اكتشف المزيد" data-en="Discover More">اكتشف المزيد</span></div>
+ </div>
+</section>
+
+<section id="products">
+ <h2 data-ar="منتجات COVIX" data-en="COVIX Products">منتجات COVIX</h2>
+ <p class="subtitle" data-ar="بنجهز أول مجموعة من منتجاتنا. ترقبوا الإطلاق قريبًا."
+    data-en="We're preparing our first collection. Coming soon.">
+    بنجهز أول مجموعة من منتجاتنا. ترقبوا الإطلاق قريبًا.
+ </p>
+ <div class="products">
+  <div class="product"><div class="product-icon">✦</div><h3 data-ar="جرابات الموبايل" data-en="Phone Cases">جرابات الموبايل</h3><span class="soon" data-ar="قريبًا" data-en="Coming Soon">قريبًا</span></div>
+  <div class="product"><div class="product-icon">ϟ</div><h3 data-ar="الشواحن" data-en="Chargers">الشواحن</h3><span class="soon" data-ar="قريبًا" data-en="Coming Soon">قريبًا</span></div>
+  <div class="product"><div class="product-icon">⌁</div><h3 data-ar="الكابلات" data-en="Cables">الكابلات</h3><span class="soon" data-ar="قريبًا" data-en="Coming Soon">قريبًا</span></div>
+ </div>
+</section>
+
+<section class="about">
+ <div class="logo">COVI<span>X</span></div>
+ <h2 data-ar="عن COVIX" data-en="About COVIX">عن COVIX</h2>
+ <p class="subtitle"
+ data-ar="براند لإكسسوارات الموبايل، بنهتم بالتفاصيل وبنقدم تجربة تليق بيك."
+ data-en="A mobile accessories brand focused on details and an experience made for you.">
+ براند لإكسسوارات الموبايل، بنهتم بالتفاصيل وبنقدم تجربة تليق بيك.
+ </p>
+ <h3 data-ar="تابعنا" data-en="Follow Us">تابعنا</h3>
+ <div class="social">
+  <a href="https://www.facebook.com/share/1Kk4zpuo6V/" target="_blank">Facebook</a>
+  <a href="https://www.instagram.com/covix_27/" target="_blank">Instagram</a>
+  <a href="https://wa.me/201043184016" target="_blank">WhatsApp</a>
+ </div>
+</section>
+
+<footer>© 2026 COVIX. All Rights Reserved.</footer>
+
+<script>
+let currentLang="ar";
+document.getElementById("language").onclick=function(){
+ currentLang=currentLang==="ar"?"en":"ar";
+ document.documentElement.lang=currentLang;
+ document.documentElement.dir=currentLang==="ar"?"rtl":"ltr";
+ document.querySelectorAll("[data-ar]").forEach(function(el){
+  el.textContent=el.getAttribute("data-"+currentLang);
+ });
+ this.textContent=currentLang==="ar"?"EN":"عربي";
+};
+</script>
+</body>
+   </html>
+                                                    
