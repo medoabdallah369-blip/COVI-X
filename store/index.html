@@ -3,303 +3,404 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#101010">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
 <title>COVIX | Official Store</title>
+<meta name="description" content="COVIX Mobile Accessories Official Store">
+
 <style>
 *{box-sizing:border-box}
-body{margin:0;background:#0d0d0f;color:#f5f5f5;font-family:Arial,Tahoma,sans-serif}
-button,input,select,textarea{font:inherit}
-button{cursor:pointer}
-header{background:#111;border-bottom:1px solid #333;padding:16px 5%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:5}
-.logo{font-size:30px;font-weight:900;letter-spacing:3px;direction:ltr}
-.logo span{color:#aaa}
-.actions{display:flex;gap:9px}
-.action{background:#222;color:white;border:1px solid #555;padding:9px 13px;border-radius:6px}
-.hero{text-align:center;padding:75px 15px;background:radial-gradient(ellipse,#333,#151515 55%,#0d0d0f)}
-.hero h1{font-size:clamp(35px,8vw,58px);margin:15px 0}
-.hero p{color:#bbb}
-.silver{color:#c5c7ca}
-.btn{background:#c5c7ca;color:#111;border:0;padding:12px 22px;border-radius:5px;font-weight:bold}
-section{padding:45px 6%}
-.subtitle{color:#999;line-height:1.8}
-.products{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
-.product{background:#19191c;border:1px solid #333;border-radius:10px;padding:20px;text-align:center}
-.product img{width:100%;height:150px;object-fit:contain}
-.product-icon{font-size:48px;color:#aaa}
-.price{font-weight:bold;color:#ddd}
-.product button{margin-top:12px}
-.empty{text-align:center;padding:35px 15px;border:1px dashed #555;border-radius:10px;color:#aaa;line-height:2}
-.about{background:#171719;text-align:center;border-block:1px solid #333}
-.social{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
-.social a{color:white;border:1px solid #777;padding:10px 16px;border-radius:6px;text-decoration:none}
-footer{text-align:center;color:#888;padding:25px;font-size:13px}
-.overlay{display:none;position:fixed;inset:0;background:#000b;z-index:10;justify-content:center;align-items:center;padding:12px}
-.overlay.show{display:flex}
-.panel{background:#19191c;border:1px solid #555;border-radius:12px;width:100%;max-width:480px;max-height:90vh;overflow:auto;padding:22px}
-.panel-head{display:flex;justify-content:space-between;align-items:center}
-.close{background:none;color:white;border:0;font-size:26px}
-.cart-item{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 0;border-bottom:1px solid #333}
-.qty{display:flex;align-items:center;gap:9px}
-.qty button{background:#333;color:white;border:0;border-radius:4px;padding:5px 10px}
-.total{display:flex;justify-content:space-between;padding:18px 0;font-weight:bold}
-.field{margin:13px 0}
-.field label{display:block;margin-bottom:7px;color:#ccc}
-.field input,.field select,.field textarea{width:100%;background:#101010;color:white;border:1px solid #555;border-radius:6px;padding:12px}
-.field textarea{min-height:75px}
-.full{width:100%;margin-top:10px}
-.notice{font-size:12px;color:#aaa;line-height:1.8}
+
+body{
+ margin:0;
+ background:#fff;
+ color:#111;
+ font-family:Arial,Tahoma,sans-serif;
+}
+
+a{text-decoration:none;color:inherit}
+
+header{
+ background:#fff;
+ border-bottom:1px solid #eee;
+ padding:16px 5%;
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ position:sticky;
+ top:0;
+ z-index:10;
+}
+
+.logo{
+ direction:ltr;
+ display:inline-flex;
+ align-items:center;
+ font-size:35px;
+ font-weight:900;
+ letter-spacing:1px;
+ color:#050505;
+}
+
+.logo-i{
+ position:relative;
+ display:inline-block;
+}
+
+.logo-i:before{
+ content:"";
+ position:absolute;
+ width:19px;
+ height:9px;
+ background:#d9a12d;
+ top:-5px;
+ left:1px;
+ transform:skew(-25deg);
+}
+
+.logo-sub{
+ direction:ltr;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ gap:12px;
+ font-size:12px;
+ font-weight:bold;
+ letter-spacing:5px;
+ color:#111;
+ margin-top:5px;
+ white-space:nowrap;
+}
+
+.logo-sub:before,
+.logo-sub:after{
+ content:"";
+ height:3px;
+ width:35px;
+ background:#d9a12d;
+}
+
+.lang{
+ background:white;
+ color:#111;
+ border:1px solid #222;
+ padding:9px 17px;
+ border-radius:5px;
+ cursor:pointer;
+}
+
+.hero{
+ text-align:center;
+ padding:75px 15px 55px;
+ background:#fff;
+}
+
+.hero .logo{
+ font-size:clamp(55px,12vw,100px);
+}
+
+.hero .logo-i:before{
+ width:clamp(24px,5vw,45px);
+ height:clamp(11px,2vw,19px);
+ top:-10px;
+}
+
+.hero .logo-sub{
+ font-size:clamp(11px,2.5vw,19px);
+ letter-spacing:clamp(3px,1vw,8px);
+ margin-top:15px;
+}
+
+section{
+ padding:45px 6%;
+}
+
+h2{
+ font-size:27px;
+ color:#111;
+}
+
+.subtitle{
+ color:#777;
+ line-height:1.8;
+}
+
+.categories{
+ display:grid;
+ grid-template-columns:repeat(4,1fr);
+ gap:15px;
+}
+
+.cat{
+ background:#fff;
+ border:1px solid #e5e5e5;
+ padding:25px 12px;
+ text-align:center;
+ border-radius:8px;
+ transition:.2s;
+}
+
+.cat:hover{
+ border-color:#d9a12d;
+ transform:translateY(-3px);
+}
+
+.cat b{
+ display:block;
+ margin-bottom:10px;
+}
+
+.cat span{
+ font-size:13px;
+ color:#888;
+}
+
+.products{
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:15px;
+}
+
+.product{
+ background:#fff;
+ border:1px solid #e5e5e5;
+ border-radius:9px;
+ padding:25px 15px;
+ text-align:center;
+}
+
+.product-icon{
+ font-size:42px;
+ color:#d9a12d;
+}
+
+.product p{
+ color:#888;
+}
+
+.soon{
+ color:#a87818;
+ border:1px solid #d9a12d;
+ padding:7px 15px;
+ display:inline-block;
+ border-radius:20px;
+ font-size:12px;
+}
+
+.about{
+ background:#fafafa;
+ border-block:1px solid #eee;
+ text-align:center;
+}
+
+.social{
+ display:flex;
+ justify-content:center;
+ gap:12px;
+ flex-wrap:wrap;
+ margin-top:20px;
+}
+
+.social a{
+ border:1px solid #ddd;
+ padding:11px 19px;
+ border-radius:6px;
+ transition:.2s;
+}
+
+.social a:hover{
+ background:#111;
+ color:white;
+}
+
+footer{
+ text-align:center;
+ padding:25px;
+ color:#777;
+ font-size:13px;
+ background:#fff;
+}
+
 @media(max-width:650px){
-.products{grid-template-columns:1fr}
-.hero{padding:60px 15px}
+ .categories{grid-template-columns:repeat(2,1fr)}
+ .products{grid-template-columns:1fr}
+ .hero{padding:60px 10px 40px}
+ .logo-sub{letter-spacing:3px}
 }
 </style>
 </head>
+
 <body>
 
 <header>
- <a class="logo">COVI<span>X</span></a>
- <div class="actions">
-  <button class="action" id="langBtn">EN</button>
-  <button class="action" onclick="openCart()">🛒 <span id="cartCount">0</span></button>
- </div>
+ <a class="logo" href="#">
+  COV<span class="logo-i">I</span>X
+ </a>
+ <button class="lang" id="language">EN</button>
 </header>
 
 <div class="hero">
- <div class="silver">COVIX OFFICIAL STORE</div>
- <h1 data-ar="اختار أسلوبك مع COVIX"
- data-en="Choose Your Style with COVIX">اختار أسلوبك مع COVIX</h1>
- <p data-ar="إكسسوارات موبايل تجمع بين الأناقة والجودة."
- data-en="Mobile accessories combining style and quality.">
- إكسسوارات موبايل تجمع بين الأناقة والجودة.
- </p>
- <a href="#products" class="btn"
- data-ar="اكتشف منتجاتنا" data-en="Explore Products">اكتشف منتجاتنا</a>
+
+ <div class="logo">
+  COV<span class="logo-i">I</span>X
+ </div>
+
+ <div class="logo-sub">
+  MOBILE ACCESSORIES
+ </div>
+
 </div>
 
+<section id="categories">
+
+ <h2 data-ar="أقسام المتجر"
+     data-en="Shop Categories">أقسام المتجر</h2>
+
+ <p class="subtitle"
+ data-ar="كل احتياجات موبايلك في مكان واحد."
+ data-en="Everything your phone needs in one place.">
+ كل احتياجات موبايلك في مكان واحد.
+ </p>
+
+ <div class="categories">
+
+  <div class="cat">
+   <b data-ar="جرابات الموبايل"
+      data-en="Phone Cases">جرابات الموبايل</b>
+   <span data-ar="حماية وأناقة"
+         data-en="Protection & Style">حماية وأناقة</span>
+  </div>
+
+  <div class="cat">
+   <b data-ar="الشواحن"
+      data-en="Chargers">الشواحن</b>
+   <span data-ar="طاقة وأداء"
+         data-en="Power & Performance">طاقة وأداء</span>
+  </div>
+
+  <div class="cat">
+   <b data-ar="الكابلات والوصلات"
+      data-en="Cables">الكابلات والوصلات</b>
+   <span data-ar="اتصال أسرع"
+         data-en="Fast Connection">اتصال أسرع</span>
+  </div>
+
+  <div class="cat">
+   <b data-ar="إكسسوارات متنوعة"
+      data-en="Accessories">إكسسوارات متنوعة</b>
+   <span data-ar="اكتشف المزيد"
+         data-en="Discover More">اكتشف المزيد</span>
+  </div>
+
+ </div>
+</section>
+
 <section id="products">
- <h2 data-ar="منتجات COVIX" data-en="COVIX Products">منتجات COVIX</h2>
+
+ <h2 data-ar="منتجات COVIX"
+     data-en="COVIX Products">منتجات COVIX</h2>
+
  <p class="subtitle"
  data-ar="بنجهز أول مجموعة من منتجاتنا. ترقبوا الإطلاق قريبًا."
- data-en="Our first collection is being prepared. Coming soon.">
+ data-en="We're preparing our first collection. Coming soon.">
  بنجهز أول مجموعة من منتجاتنا. ترقبوا الإطلاق قريبًا.
  </p>
- <div id="productList" class="products"></div>
+
+ <div class="products">
+
+  <div class="product">
+   <div class="product-icon">✦</div>
+   <h3 data-ar="جرابات الموبايل"
+       data-en="Phone Cases">جرابات الموبايل</h3>
+   <span class="soon"
+   data-ar="قريبًا"
+   data-en="Coming Soon">قريبًا</span>
+  </div>
+
+  <div class="product">
+   <div class="product-icon">ϟ</div>
+   <h3 data-ar="الشواحن"
+       data-en="Chargers">الشواحن</h3>
+   <span class="soon"
+   data-ar="قريبًا"
+   data-en="Coming Soon">قريبًا</span>
+  </div>
+
+  <div class="product">
+   <div class="product-icon">⌁</div>
+   <h3 data-ar="الكابلات"
+       data-en="Cables">الكابلات</h3>
+   <span class="soon"
+   data-ar="قريبًا"
+   data-en="Coming Soon">قريبًا</span>
+  </div>
+
+ </div>
 </section>
 
 <section class="about">
- <div class="logo">COVI<span>X</span></div>
- <h2 data-ar="عن COVIX" data-en="About COVIX">عن COVIX</h2>
+
+ <div class="logo">
+  COV<span class="logo-i">I</span>X
+ </div>
+
+ <div class="logo-sub">
+  MOBILE ACCESSORIES
+ </div>
+
+ <h2 data-ar="عن COVIX"
+     data-en="About COVIX">عن COVIX</h2>
+
  <p class="subtitle"
  data-ar="براند لإكسسوارات الموبايل، بنهتم بالتفاصيل وبنقدم تجربة تليق بيك."
- data-en="A mobile accessories brand focused on quality and details.">
+ data-en="A mobile accessories brand focused on details and an experience made for you.">
  براند لإكسسوارات الموبايل، بنهتم بالتفاصيل وبنقدم تجربة تليق بيك.
  </p>
- <h3 data-ar="تابعنا" data-en="Follow Us">تابعنا</h3>
+
+ <h3 data-ar="تابعنا"
+     data-en="Follow Us">تابعنا</h3>
+
  <div class="social">
-  <a href="https://www.facebook.com/share/1Kk4zpuo6V/" target="_blank">Facebook</a>
-  <a href="https://www.instagram.com/covix_27/" target="_blank">Instagram</a>
-  <a href="https://wa.me/201043184016" target="_blank">WhatsApp</a>
+
+  <a href="https://www.facebook.com/share/1Kk4zpuo6V/"
+     target="_blank">Facebook</a>
+
+  <a href="https://www.instagram.com/covix_27/"
+     target="_blank">Instagram</a>
+
+  <a href="https://wa.me/201043184016"
+     target="_blank">WhatsApp</a>
+
  </div>
 </section>
 
-<footer>© 2026 COVIX. All Rights Reserved.</footer>
-
-<div class="overlay" id="cartOverlay">
- <div class="panel">
-  <div class="panel-head">
-   <h2 data-ar="سلة المشتريات" data-en="Shopping Cart">سلة المشتريات</h2>
-   <button class="close" onclick="closeCart()">×</button>
-  </div>
-  <div id="cartItems"></div>
-  <div class="total">
-   <span data-ar="الإجمالي" data-en="Total">الإجمالي</span>
-   <span id="cartTotal">0 EGP</span>
-  </div>
-  <button class="btn full" onclick="showCheckout()"
-   data-ar="إتمام الطلب" data-en="Checkout">إتمام الطلب</button>
-  <p class="notice" data-ar="الطلب يتم تأكيده من خلال واتساب."
-   data-en="Your order will be confirmed through WhatsApp.">
-   الطلب يتم تأكيده من خلال واتساب.
-  </p>
- </div>
-</div>
-
-<div class="overlay" id="checkoutOverlay">
- <div class="panel">
-  <div class="panel-head">
-   <h2 data-ar="بيانات الطلب" data-en="Order Details">بيانات الطلب</h2>
-   <button class="close" onclick="closeCheckout()">×</button>
-  </div>
-  <form id="checkoutForm">
-   <div class="field">
-    <label data-ar="الاسم بالكامل" data-en="Full Name">الاسم بالكامل</label>
-    <input id="customerName" required>
-   </div>
-   <div class="field">
-    <label data-ar="رقم الهاتف" data-en="Phone Number">رقم الهاتف</label>
-    <input id="customerPhone" type="tel" required>
-   </div>
-   <div class="field">
-    <label data-ar="العنوان بالتفصيل" data-en="Full Address">العنوان بالتفصيل</label>
-    <textarea id="customerAddress" required></textarea>
-   </div>
-   <div class="field">
-    <label data-ar="طريقة الدفع" data-en="Payment Method">طريقة الدفع</label>
-    <select id="payment" required>
-     <option value="الدفع عند الاستلام">الدفع عند الاستلام</option>
-     <option value="الدفع الإلكتروني - تأكيد التفاصيل عبر واتساب">الدفع الإلكتروني - تأكيد التفاصيل عبر واتساب</option>
-    </select>
-   </div>
-   <div class="field">
-    <label data-ar="ملاحظات إضافية" data-en="Notes">ملاحظات إضافية</label>
-    <textarea id="notes"></textarea>
-   </div>
-   <button class="btn full" type="submit"
-    data-ar="إرسال الطلب عبر واتساب" data-en="Send Order via WhatsApp">
-    إرسال الطلب عبر واتساب
-   </button>
-  </form>
- </div>
-</div>
+<footer>
+ © 2026 COVIX. All Rights Reserved.
+</footer>
 
 <script>
-// أضف المنتجات والأسعار هنا بعد وصول البضاعة
-const PRODUCTS = [
- // مثال لإضافة منتج:
- // {id:1,name:"اسم المنتج",price:250,category:"شواحن",image:"images/product.jpg"}
-];
+let currentLang="ar";
 
-let cart = {};
-let currentLang = "ar";
+document.getElementById("language").onclick=function(){
 
-function money(value){
- return Number(value).toLocaleString("en-US")+" EGP";
-}
-
-function renderProducts(){
- const box=document.getElementById("productList");
- if(PRODUCTS.length===0){
-  box.innerHTML='<div class="empty" style="grid-column:1/-1">✦<br>منتجات COVIX قريبًا<br>نجهز لكم أول مجموعة من المنتجات</div>';
-  return;
- }
- box.innerHTML=PRODUCTS.map(p=>`
- <div class="product">
- ${p.image?`<img src="${p.image}" alt="">`:'<div class="product-icon">✦</div>'}
- <h3>${escapeHTML(p.name)}</h3>
- <p class="price">${money(p.price)}</p>
- <button class="btn" onclick="addToCart(${p.id})">إضافة للسلة</button>
- </div>`).join("");
-}
-
-function escapeHTML(value){
- return String(value).replace(/[&<>"']/g,c=>({
- '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'
- })[c]);
-}
-
-function addToCart(id){
- const p=PRODUCTS.find(x=>x.id===id);
- if(!p)return;
- cart[id]=(cart[id]||0)+1;
- renderCart();
-}
-
-function changeQty(id,amount){
- cart[id]=(cart[id]||0)+amount;
- if(cart[id]<=0)delete cart[id];
- renderCart();
-}
-
-function getTotal(){
- return PRODUCTS.reduce((sum,p)=>sum+p.price*(cart[p.id]||0),0);
-}
-
-function renderCart(){
- const items=document.getElementById("cartItems");
- const selected=PRODUCTS.filter(p=>cart[p.id]);
- document.getElementById("cartCount").textContent=
-  Object.values(cart).reduce((a,b)=>a+b,0);
- document.getElementById("cartTotal").textContent=money(getTotal());
-
- if(!selected.length){
-  items.innerHTML='<div class="empty">سلة المشتريات فارغة حاليًا</div>';
-  return;
- }
-
- items.innerHTML=selected.map(p=>`
- <div class="cart-item">
- <div><b>${escapeHTML(p.name)}</b><br><small>${money(p.price)}</small></div>
- <div class="qty">
- <button onclick="changeQty(${p.id},-1)">−</button>
- ${cart[p.id]}
- <button onclick="changeQty(${p.id},1)">+</button>
- </div>
- </div>`).join("");
-}
-
-function openCart(){
- renderCart();
- document.getElementById("cartOverlay").classList.add("show");
-}
-function closeCart(){
- document.getElementById("cartOverlay").classList.remove("show");
-}
-function showCheckout(){
- if(!Object.keys(cart).length){
-  alert("السلة فارغة");
-  return;
- }
- closeCart();
- document.getElementById("checkoutOverlay").classList.add("show");
-}
-function closeCheckout(){
- document.getElementById("checkoutOverlay").classList.remove("show");
-}
-
-document.getElementById("checkoutForm").addEventListener("submit",function(e){
- e.preventDefault();
- if(!Object.keys(cart).length)return;
-
- const name=document.getElementById("customerName").value.trim();
- const phone=document.getElementById("customerPhone").value.trim();
- const address=document.getElementById("customerAddress").value.trim();
- const payment=document.getElementById("payment").value;
- const notes=document.getElementById("notes").value.trim();
-
- if(!name||!phone||!address)return;
-
- const lines=PRODUCTS.filter(p=>cart[p.id]).map(p=>
- `${p.name} × ${cart[p.id]} = ${money(p.price*cart[p.id])}`
- );
-
- const message=
- `طلب جديد من متجر COVIX\n\n`+
- `الاسم: ${name}\n`+
- `الهاتف: ${phone}\n`+
- `العنوان: ${address}\n\n`+
- `المنتجات:\n${lines.join("\n")}\n\n`+
- `الإجمالي: ${money(getTotal())}\n`+
- `طريقة الدفع: ${payment}\n`+
- `ملاحظات: ${notes||"لا يوجد"}`;
-
- const url="https://wa.me/201043184016?text="+encodeURIComponent(message);
- window.open(url,"_blank");
-});
-
-document.getElementById("langBtn").onclick=function(){
  currentLang=currentLang==="ar"?"en":"ar";
- document.documentElement.lang=currentLang;
- document.documentElement.dir=currentLang==="ar"?"rtl":"ltr";
- document.querySelectorAll("[data-ar]").forEach(el=>{
-  el.textContent=el.getAttribute("data-"+currentLang);
- });
- this.textContent=currentLang==="ar"?"EN":"عربي";
-};
 
-renderProducts();
-renderCart();
+ document.documentElement.lang=currentLang;
+
+ document.documentElement.dir=
+ currentLang==="ar"?"rtl":"ltr";
+
+ document.querySelectorAll("[data-ar]").forEach(function(el){
+
+  el.textContent=el.getAttribute("data-"+currentLang);
+
+ });
+
+ this.textContent=currentLang==="ar"?"EN":"عربي";
+
+};
 </script>
+
 </body>
-  </html>
- 
+ </html>
+  
